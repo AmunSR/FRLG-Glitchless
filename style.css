@@ -1,15 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
 body {
-    font-family: Arial;
+    font-family: Lato;
+    color: white;
+    min-height: 100vh;
+    background-image:
+            linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+            url("img/bg.png");
 }
 main, header {
     line-height: 25px;
+}
+a{
+    color: cyan;
+}
+a:visited{
+    color: darkcyan;
+}
+hr{
+    border: 0;
+    height: 2px;
+    background-color: darkgray;
+    border-radius: 2px;
+    margin: 40px 0;
 }
 #stats label {
     display: inline-block;
     width: 80px;
 }
+input, option, select, button{
+    color: white;
+    background-color: black;
+}
+button{
+    border-radius: 20px;
+    width: 80px;
+    height: 25px;
+}
+b{
+    font-weight: 800;
+}
 table, th, td {
-    border: 1px solid black;
+    border: 1px solid white;
     border-collapse: collapse;
 }
 .speedtie {
@@ -88,9 +119,6 @@ div {
 }
 .nidoranf {
     color: mediumaquamarine;
-    font-weight: bold;
-}
-.elixir {
     font-weight: bold;
 }
 .spearow {
