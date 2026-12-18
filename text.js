@@ -154,7 +154,7 @@ const rules = [
     ["Paralyze Heal", "paralyze"],
     ["Rare Candy", "blue"],
     ["Max Elixir", "elixir"],
-    ["Elixir", "elixir"],
+    ["Elixir", "antidote"],
     ["Oran Berry", "oddish"],
     ["Ether", "elixir"],
     ["Sitrus Berry", "antidote"],
