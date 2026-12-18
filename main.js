@@ -547,10 +547,10 @@ function updateAll() {
         voltorbt2 = '4(5)';
     }
 
-    if (version === "fr" && slave === "rat"){
+    if (slave === "rat"){
         paras = '<li>Catch a Paras right before you exit Mt. Moon.</li><img src="img/paras.png" alt="paras">';
-    } else if (version === "fr" && slave === "both"){
-        paras = '<li><b>FireRed</b>: If you havent caught Nidoran before, catch a Paras right before you exit Mt. Moon.</li><img src="img/paras.png" alt="paras">';
+    } else if (slave === "both"){
+        paras = '<li>If you havent caught Nidoran before, catch a Paras right before you exit Mt. Moon.</li><img src="img/paras.png" alt="paras">';
     }
 
     if (optional !== "josh" && spe >= 25 && spe <= 30 || optional === "josh" && spe >= 24 && spe <= 29){
